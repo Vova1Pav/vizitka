@@ -9,9 +9,10 @@ body {
 header {
     width: 100vw;
     height: 100vh;
-    background: url(header_bg.webp);
+    background: url(1.jpg);
     background-size: cover;
     display: flex;
+    color: rgb(57, 57, 203);
 }
 
 .header_left {
@@ -25,6 +26,10 @@ header {
     padding: 0 5vw;
     box-sizing: border-box;
     text-align: right;
+}
+
+.name:hover {
+    transform: scale(1.1);
 }
 
 .header_left p {
